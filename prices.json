@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-20",
  "changes": [
   {
    "id": "1password-us-2026-03-families",
@@ -1332,6 +1332,54 @@
    "to": 6.99,
    "effective": "2026-08-03",
    "source": "https://musicbusinessworldwide.com/tidal-to-become-latest-music-streaming-platform-to-raise-subscription-prices"
+  },
+  {
+   "id": "trello-us-2027-02-premium",
+   "serviceId": "trello",
+   "plan": "Premium",
+   "country": "US",
+   "currency": "USD",
+   "frequency": "monthly",
+   "from": 12.5,
+   "to": 15.0,
+   "effective": "2027-02-01",
+   "source": "https://support.atlassian.com/trello/docs/trello-pricing-changes/"
+  },
+  {
+   "id": "trello-us-2027-02-premium-y",
+   "serviceId": "trello",
+   "plan": "Premium",
+   "country": "US",
+   "currency": "USD",
+   "frequency": "annual",
+   "from": 119.99,
+   "to": 144.0,
+   "effective": "2027-02-01",
+   "source": "https://support.atlassian.com/trello/docs/trello-pricing-changes/"
+  },
+  {
+   "id": "trello-us-2027-02-standard",
+   "serviceId": "trello",
+   "plan": "Standard",
+   "country": "US",
+   "currency": "USD",
+   "frequency": "monthly",
+   "from": 6.0,
+   "to": 7.5,
+   "effective": "2027-02-01",
+   "source": "https://support.atlassian.com/trello/docs/trello-pricing-changes/"
+  },
+  {
+   "id": "trello-us-2027-02-standard-y",
+   "serviceId": "trello",
+   "plan": "Standard",
+   "country": "US",
+   "currency": "USD",
+   "frequency": "annual",
+   "from": 60.0,
+   "to": 72.0,
+   "effective": "2027-02-01",
+   "source": "https://support.atlassian.com/trello/docs/trello-pricing-changes/"
   },
   {
    "id": "xbox-game-pass-de-2026-04-pc",
